@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.cognee/
+cognee_data/
+*.log
+.DS_Store
+provenance_state.json

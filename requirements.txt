@@ -1,0 +1,3 @@
+# Cognee Hackathon — Prerelease-Build laut README. NICHT auf stable hochziehen,
+# die Cloud-APIs (serve/remember/recall/improve_skill) sind gegen dev1 gebaut.
+cognee==1.2.0.dev1
